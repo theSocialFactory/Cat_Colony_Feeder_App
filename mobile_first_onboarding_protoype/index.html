@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Colony Feeder - Onboarding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="onboarding-container">
+        <!-- Step 1 -->
+        <div class="onboarding-screen active" id="step1">
+            <img src="logo.png.jpg" alt="App Logo" class="logo">
+            <h1>Welcome to Cat Colony Feeder</h1>
+            <p>Organize feeding schedules, track cat health, and build a strong community for our furry friends.</p>
+            <button onclick="nextStep()">Get Started</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="onboarding-screen" id="step2">
+            <h2>Step 1: Create Your Profile</h2>
+            <p>Highlight your feeding areas, set your availability, and manage your contributions.</p>
+            <button onclick="prevStep()">Back</button>
+            <button onclick="nextStep()">Next</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="onboarding-screen" id="step3">
+            <h2>Step 2: Choose a Colony</h2>
+            <p>View the map, tag colonies, and see which days need help feeding.</p>
+            <button onclick="prevStep()">Back</button>
+            <button onclick="nextStep()">Next</button>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="onboarding-screen" id="step4">
+            <h2>Step 3: Track Health & Status</h2>
+            <p>Mark cats as sick, vaccinated, pregnant, or ready for tagging.</p>
+            <button onclick="prevStep()">Back</button>
+            <button onclick="nextStep()">Finish</button>
+        </div>
+
+        <!-- Completion Screen -->
+        <div class="onboarding-screen" id="step5">
+            <h1>You're All Set!</h1>
+            <p>Let's make a difference, one feeding at a time.</p>
+            <button onclick="startApp()">Start Using App</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
